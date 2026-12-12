@@ -4,23 +4,25 @@
 
 ---
 
-## 📥 Última Versión: 202612094
+## 📥 Última Versión: 202612111
 
 Descarga la versión más reciente para disfrutar de las últimas funcionalidades y mejoras de estabilidad.
 
-*   **Fecha de lanzamiento:** 9 de diciembre, 2026, 3:43 PM
-*   **Enlace de descarga:** [**Descargar MozartNET Móvil Versión 202612094**](https://github.com/Infotek-Devs/MozartNet.Movil.Releases/releases/download/v202612094/MozartNetMovil-202612094.apk)
+*   **Fecha de lanzamiento:** 11 de diciembre, 2026, 11:30 PM
+*   **Enlace de descarga:** [**Descargar MozartNET Móvil Versión 202612111**](https://github.com/Infotek-Devs/MozartNet.Movil.Releases/releases/download/v202612111/MozartNetMovil-202612111.apk)
 
-### ✨ Novedades Principales en la Versión 202612094
+### ✨ Novedades Principales en la Versión 202612111
 
-*   **📍 Ubicaciones: Lista de Selección de Vuelta:** En traspasos, salidas y entradas la lista de ubicaciones vuelve a abrirse y a elegirse como antes; la búsqueda escrita llegará en una versión siguiente.
+*   **⚡ Captura Rápida (desde la 202612110):** Al escanear, el artículo entra directo a la lista sin abrir su ficha; la ficha se abre sola si falta un dato y al tocar el renglón. Se apaga en Configuración, sección Generales.
+*   **📤 Salidas: Existencia al Repetir:** Al escanear otra vez un artículo se revisa la existencia de su ubicación, también entre cajas y piezas; si no alcanza, entra en otra ubicación con existencia o se abre la ficha.
+*   **📥 Entradas y 🔄 Traspasos:** Correcciones en la ficha de entradas y con lecturas muy seguidas del escáner.
 
 ---
 ## 🚀 Cómo Instalar
 
 Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 
-1.  **Descarga el archivo APK** desde el [enlace de la última versión](#-última-versión-202612094).
+1.  **Descarga el archivo APK** desde el [enlace de la última versión](#-última-versión-202612111).
 2.  **Habilita la instalación de fuentes desconocidas:**
     *   Ve a **Ajustes** > **Seguridad** en tu dispositivo.
     *   Activa la opción **"Fuentes desconocidas"** o **"Instalar aplicaciones desconocidas"**. Este paso es necesario porque estás instalando la app directamente y no desde la Google Play Store.
