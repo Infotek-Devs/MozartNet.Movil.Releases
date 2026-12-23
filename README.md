@@ -4,25 +4,26 @@
 
 ---
 
-## 📥 Última Versión: 202612111
+## 📥 Última Versión: 202612211
 
 Descarga la versión más reciente para disfrutar de las últimas funcionalidades y mejoras de estabilidad.
 
-*   **Fecha de lanzamiento:** 11 de diciembre, 2026, 11:30 PM
-*   **Enlace de descarga:** [**Descargar MozartNET Móvil Versión 202612111**](https://github.com/Infotek-Devs/MozartNet.Movil.Releases/releases/download/v202612111/MozartNetMovil-202612111.apk)
+*   **Fecha de lanzamiento:** 22 de diciembre, 2026, 4:48 PM
+*   **Enlace de descarga:** [**Descargar MozartNET Móvil Versión 202612211**](https://github.com/Infotek-Devs/MozartNetMovilReleases/releases/download/v202612211/MozartNetMovil-202612211.apk)
 
-### ✨ Novedades Principales en la Versión 202612111
+### ✨ Novedades Principales en la Versión 202612211
 
-*   **⚡ Captura Rápida (desde la 202612110):** Al escanear, el artículo entra directo a la lista sin abrir su ficha; la ficha se abre sola si falta un dato y al tocar el renglón. Se apaga en Configuración, sección Generales.
-*   **📤 Salidas: Existencia al Repetir:** Al escanear otra vez un artículo se revisa la existencia de su ubicación, también entre cajas y piezas; si no alcanza, entra en otra ubicación con existencia o se abre la ficha.
-*   **📥 Entradas y 🔄 Traspasos:** Correcciones en la ficha de entradas y con lecturas muy seguidas del escáner.
+*   **🧾 Pedidos de Clientes:** Se arma el pedido mientras se atiende al cliente y se imprime un recibo con código QR para pagarlo en caja. Requiere el permiso, una serie de pedidos y la versión del sistema de escritorio que lee el código QR.
+*   **📅 Qué Entrega Sacar Primero:** En salidas, traspasos y pedidos se avisa qué entrega sacar primero: la que caduca antes o la más antigua.
+*   **📥 Entradas:** Un artículo con movimiento automático genera también la entrada de sus piezas, con su costo, y el historial de costos queda completo.
+*   **🔒 Movimientos Rechazados:** El aviso con el motivo ya no vuelve a aparecer después de cerrarlo.
 
 ---
 ## 🚀 Cómo Instalar
 
 Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 
-1.  **Descarga el archivo APK** desde el [enlace de la última versión](#-última-versión-202612111).
+1.  **Descarga el archivo APK** desde el [enlace de la última versión](#-última-versión-202612211).
 2.  **Habilita la instalación de fuentes desconocidas:**
     *   Ve a **Ajustes** > **Seguridad** en tu dispositivo.
     *   Activa la opción **"Fuentes desconocidas"** o **"Instalar aplicaciones desconocidas"**. Este paso es necesario porque estás instalando la app directamente y no desde la Google Play Store.
@@ -34,6 +35,27 @@ Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 ---
 
 ## 📜 Historial de Cambios Recientes
+### Versión 202612151 (21 de diciembre, 2026, 10:35 AM)
+*   **Novedades principales:**
+
+*   **🔁 Movimientos Rechazados: Reintentar:** Corregida la causa, el movimiento se envía otra vez sin capturarlo de nuevo, y el motivo queda en pantalla hasta cerrarlo.
+*   **🔄 Catálogos: Al Día con el Escritorio:** Al iniciar sesión se borra del equipo lo que ya se borró en el escritorio, y la descarga llega completa.
+*   **📥 Entradas y 📤 Salidas: Reglas del Escritorio:** Fecha de caducidad en los artículos que la exigen, búsqueda de ubicaciones y ubicación por omisión en salidas.
+*   **📡 Sin Conexión: Trabajo Seguro:** La captura sigue aunque el servidor no responda y lo pendiente de enviar ya no se puede perder.
+
+### Versión 202612141 (14 de diciembre, 2026, 2:42 PM)
+*   **Novedades principales:**
+
+*   **🚫 Movimientos: Rechazados con Motivo:** Lo que el servidor rechaza queda marcado en la lista, con su motivo y la opción de descartarlo.
+*   **📥 Entradas: Salidas Automáticas:** Se generan al guardar la entrada, en el mismo registro.
+*   **🔄 Traspasos: Costo Total:** El traspaso guarda su total y su costo en moneda nacional.
+
+### Versión 202612111 (11 de diciembre, 2026, 11:30 PM)
+*   **Novedades principales:**
+
+*   **📤 Salidas: Existencia al Repetir:** Al escanear otra vez un artículo se revisa la existencia de su ubicación, también entre cajas y piezas.
+*   **📥 Entradas y 🔄 Traspasos:** Correcciones en la ficha de entradas y con lecturas muy seguidas del escáner.
+
 ### Versión 202612093 (9 de diciembre, 2026, 3:23 PM)
 *   **Novedades principales:**
 
