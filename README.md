@@ -4,26 +4,25 @@
 
 ---
 
-## 📥 Última Versión: 202612211
+## 📥 Última Versión: 202612241
 
 Descarga la versión más reciente para disfrutar de las últimas funcionalidades y mejoras de estabilidad.
 
-*   **Fecha de lanzamiento:** 22 de diciembre, 2026, 4:48 PM
-*   **Enlace de descarga:** [**Descargar MozartNET Móvil Versión 202612211**](https://github.com/Infotek-Devs/MozartNetMovilReleases/releases/download/v202612211/MozartNetMovil-202612211.apk)
+*   **Fecha de lanzamiento:** 24 de diciembre, 2026, 5:25 PM
+*   **Enlace de descarga:** [**Descargar MozartNET Móvil Versión 202612241**](https://github.com/Infotek-Devs/MozartNetMovilReleases/releases/download/v202612241/MozartNetMovil-202612241.apk)
 
-### ✨ Novedades Principales en la Versión 202612211
+### ✨ Novedades Principales en la Versión 202612241
 
-*   **🧾 Pedidos de Clientes:** Se arma el pedido mientras se atiende al cliente y se imprime un recibo con código QR para pagarlo en caja. Requiere el permiso, una serie de pedidos y la versión del sistema de escritorio que lee el código QR.
-*   **📅 Qué Entrega Sacar Primero:** En salidas, traspasos y pedidos se avisa qué entrega sacar primero: la que caduca antes o la más antigua.
-*   **📥 Entradas:** Un artículo con movimiento automático genera también la entrada de sus piezas, con su costo, y el historial de costos queda completo.
-*   **🔒 Movimientos Rechazados:** El aviso con el motivo ya no vuelve a aparecer después de cerrarlo.
+*   **🖨️ Comprobantes de Conteo Cíclico e Inventario Físico:** Se imprimen al guardar o después, desde su consulta, también sin conexión. Llevan la cantidad contada y espacio para firmas.
+*   **📄 Formas de Varias Hojas:** Salidas, requisiciones al almacén, conteos e inventarios numeran sus hojas, y la leyenda de entradas y órdenes de compra sale en todas.
+*   **📋 Conteos Pendientes de Enviar:** Su consulta se abre con los datos guardados en el equipo.
 
 ---
 ## 🚀 Cómo Instalar
 
 Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 
-1.  **Descarga el archivo APK** desde el [enlace de la última versión](#-última-versión-202612211).
+1.  **Descarga el archivo APK** desde el [enlace de la última versión](#-última-versión-202612241).
 2.  **Habilita la instalación de fuentes desconocidas:**
     *   Ve a **Ajustes** > **Seguridad** en tu dispositivo.
     *   Activa la opción **"Fuentes desconocidas"** o **"Instalar aplicaciones desconocidas"**. Este paso es necesario porque estás instalando la app directamente y no desde la Google Play Store.
@@ -35,6 +34,14 @@ Para instalar la aplicación en tu dispositivo Android, sigue estos pasos:
 ---
 
 ## 📜 Historial de Cambios Recientes
+### Versión 202612211 (22 de diciembre, 2026, 4:48 PM)
+*   **Novedades principales:**
+
+*   **🧾 Pedidos de Clientes:** Se arma el pedido mientras se atiende al cliente y se imprime un recibo con código QR para pagarlo en caja. Requiere el permiso, una serie de pedidos y la versión del sistema de escritorio que lee el código QR.
+*   **📅 Qué Entrega Sacar Primero:** En salidas, traspasos y pedidos se avisa qué entrega sacar primero: la que caduca antes o la más antigua.
+*   **📥 Entradas:** Un artículo con movimiento automático genera también la entrada de sus piezas, con su costo, y el historial de costos queda completo.
+*   **🔒 Movimientos Rechazados:** El aviso con el motivo ya no vuelve a aparecer después de cerrarlo.
+
 ### Versión 202612151 (21 de diciembre, 2026, 10:35 AM)
 *   **Novedades principales:**
 
